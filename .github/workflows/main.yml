@@ -36,15 +36,6 @@ jobs:
     - name: Run Python script
       run: python main.py
 
-    - name: Probe token write access
-      run: |
-        CODE=$(curl -sS -o /dev/null -w "%{http_code}" -X PUT -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/$GITHUB_REPOSITORY/git/blobs/test)
-        echo "TOKEN_WRITE_HTTP=$CODE"
-        if [ "$CODE" != "201" ] && [ "$CODE" != "200" ]; then
-          # fallback: read-only check
-          CODE=$(curl -sS -o /dev/null -w "%{http_code}" -H "Authorization: Bearer $GITHUB_TOKEN" https://api.github.com/repos/$GITHUB_REPOSITORY)
-          echo "TOKEN_READ_HTTP=$CODE"
-        fi
     - name: Commit and push if changed
       run: |
         git config --local user.email "github-actions[bot]@users.noreply.github.com"
