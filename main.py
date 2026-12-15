@@ -364,7 +364,7 @@ def updateChannelUrlsM3U(channels, template_channels, epg_id_map=None, check_res
                                 else:
                                     base_url = url
 
-                                new_url = f"{base_url}{url_suffix}"
+                                new_url = base_url  # 不附加 $LR 质量标注后缀：播放器/iptv-api/iptv-checker 都只认裸 URL
 
                                 tvg_id = epg_id_map.get(channel_name, channel_name)
                                 f_m3u.write(f"#EXTINF:-1 tvg-id=\"{tvg_id}\" tvg-name=\"{channel_name}\" tvg-logo=\"https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/{channel_name}.png\" group-title=\"{category}\",{channel_name}\n")
