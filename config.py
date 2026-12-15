@@ -19,7 +19,12 @@ max_lines_per_channel = 8
 # main.py 会依次请求这些地址，提取频道名和播放地址
 # 注：被注释掉的源暂时停用，可取消注释启用
 source_urls = [
-    
+    # zknjjjx/iptv - 中文卫视+央视（7820频道）
+    "https://raw.githubusercontent.com/zknjjjx/iptv/main/iptv.m3u",
+    # zilong7728/Collect-IPTV - 中文+港澳台（545频道）
+    "https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u",
+    # iptv-org - 国际频道（全量）
+    "https://iptv-org.github.io/iptv/index.m3u",
 ]
 
 # ── 酒店源 ────────────────────────────────────────────
@@ -30,7 +35,7 @@ source_urls = [
 #                      "Alibaba Cloud", "Tencent" 等
 hotel_config = {
     "hotel_api": "",
-    "enabled": True,
+    "enabled": False,
     "allowed_orgs": ["China Mobile","Alibaba Cloud"],
 }
 
