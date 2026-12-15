@@ -7,9 +7,16 @@ on:
     branches:
       - main
 
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
 jobs:
   run_script:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
 
     steps:
     - name: Checkout repository
@@ -37,6 +44,7 @@ jobs:
       run: python main.py
 
     - name: Commit and push if changed
+      id: commit
       run: |
         git config --local user.email "github-actions[bot]@users.noreply.github.com"
         git config --local user.name "github-actions[bot]"
@@ -44,9 +52,32 @@ jobs:
         if ! git diff --staged --quiet; then
           git commit -m "Auto-update live files"
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+        else
+          echo "changed=false" >> "$GITHUB_OUTPUT"
         fi
 
-    env:
-      TZ: Asia/Shanghai
+    - name: Stage Pages site
+      run: |
+        mkdir -p pages-site
+        cp live.m3u live.txt pages-site/ 2>/dev/null || true
+        printf '<!doctype html><meta charset="utf-8"><title>IPTV live</title><h1>IPTV live sources</h1><p><a href="live.m3u">live.m3u</a> | <a href="live.txt">live.txt</a></p>' > pages-site/index.html
 
-# touch
+    - name: Upload Pages artifact
+      uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+      with:
+        path: pages-site
+
+  deploy-pages:
+    needs: run_script
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+    - name: Deploy to GitHub Pages
+      id: deployment
+      uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+
+env:
+  TZ: Asia/Shanghai
