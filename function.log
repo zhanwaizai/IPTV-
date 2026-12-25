@@ -1,219 +1,225 @@
-2026-12-24 10:01:56,091 - WARNING - [EPG映射] 所有 EPG 源均加载失败，将使用默认数字 ID
-2026-12-24 10:01:56,308 - INFO - url: https://raw.githubusercontent.com/zknjjjx/iptv/main/iptv.m3u 获取成功，判断为m3u格式
-2026-12-24 10:01:56,318 - INFO - url: https://raw.githubusercontent.com/zknjjjx/iptv/main/iptv.m3u 抓取成功，包含频道分类: 更新时间, 央视频道, 💰央视付费频道, 🎵音乐频道, 🏀体育频道, 卫视频道, ☘️广东频道, 广东频道, 体育频道, 港澳代理, ☘️浙江频道, 浙江频道, 地方频道, 🪁动画频道, 儿童频道, ☘️北京频道, 北京频道, ☘️上海频道, 数字频道, 上海频道, 咪咕央视, 动画频道, 移动IPTV, ☘️重庆频道, 重庆频道, ☘️江苏频道, 江苏频道, ☘️辽宁频道, 辽宁频道, ☘️湖南频道, 湖南频道, ☘️湖北频道, 湖北频道, ☘️广西频道, 广西频道, ☘️天津频道, ☘️四川频道, 四川频道, ☘️陕西频道, 陕西频道, ☘️福建频道, 福建频道, ☘️海南频道, 海南频道, ☘️河南频道, 戏曲频道, 河南频道, ☘️河北频道, 河北频道, ☘️贵州频道, 贵州频道, ☘️甘肃频道, 甘肃频道, ☘️新疆频道, ☘️山东频道, 山东频道, ☘️山西频道, 山西频道, ☘️安徽频道, 安徽频道, ☘️宁夏频道, ☘️吉林频道, 吉林频道, ☘️内蒙古频道, 内蒙频道, ☘️云南频道, 云南频道, ☘️青海频道, ☘️黑龙江频道, 黑龙江频道, 🌊港·澳·台, 港澳台频道, 港澳台, 其他频道, 🎬电影频道, APTV专享, 电影, NewTV, 卡通频道, 🎮游戏频道, 游戏频道, 🏛经典剧场, 电视剧, 埋堆堆频道, 电视剧频道, 其他, 4K频道, 备用频道, 纪录片, IHOT频道, NewTV频道, 咪咕赛事, 虎牙影视, 斗鱼影视, 点播电影, 江西频道, 春晚频道, 国际频道, 国际台, 电影频道, 新疆频道, 纪录频道, 综艺频道, 咪咕直播, 音乐频道, 解说频道, 宁夏频道, 天津频道, 春晚, 直播中国, MTV, 收音机频道
-2026-12-24 10:01:56,377 - INFO - url: https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u 获取成功，判断为m3u格式
-2026-12-24 10:01:56,378 - INFO - url: https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u 抓取成功，包含频道分类: 央视频道, 卫视频道, 上海频道, 云南频道, 北京频道, 吉林频道, 四川频道, 天津频道, 宁夏频道, 安徽频道, 山西频道, 广东频道, 广西频道, 新疆频道, 江苏频道, 江西频道, 河北频道, 河南频道, 浙江频道, 湖北频道, 湖南频道, 甘肃频道, 福建频道, 辽宁频道, 重庆频道, 黑龙江频道, 港澳台频道, 文旅频道, 新闻频道, 体育频道, 影视频道, 少儿动漫, 纪录人文, 音乐频道, 戏曲综艺, 其他频道
-2026-12-24 10:01:56,540 - INFO - url: https://iptv-org.github.io/iptv/index.m3u 获取成功，判断为m3u格式
-2026-12-24 10:01:56,554 - INFO - url: https://iptv-org.github.io/iptv/index.m3u 抓取成功，包含频道分类: Movies, General, Music, Entertainment;Family;General, News, Entertainment, Religious, Animation;Kids;Religious, Music;Religious, Public;Weather, News;Public, Classic;Comedy;Public;Series, Undefined, Kids, Series, Business, Sports, Family, Entertainment;Kids, Lifestyle, Lifestyle;Relax, Culture, Comedy, Outdoor, Entertainment;News, Documentary;News, Shop, Auto, Movies;Series, Business;News, Documentary, Entertainment;General;Movies;Music, Science, Education, General;Public, Education;Kids, Movies;Religious, Legislative, Weather, General;Music, Animation, Relax, News;Sports, Education;Outdoor, Culture;News, Comedy;Family;Movies, Culture;Documentary;Entertainment;General;Movies;Music, Cooking, Culture;Music, Comedy;Series, Culture;Entertainment;Movies;Music, Classic, Business;Culture;Lifestyle, General;Religious, Classic;Movies, Travel, Documentary;Education, General;Legislative, Culture;General, Animation;Kids;Series, Classic;Series, Kids;Music, Culture;Documentary, Entertainment;Music, Culture;Education, News;Science, Kids;Science, Business;Documentary, Cooking;Lifestyle, Animation;Kids, Animation;Entertainment, Entertainment;Lifestyle, Classic;Music, General;News, Family;Religious, Education;Science, Education;General, Education;Lifestyle, Culture;Entertainment, General;Lifestyle;Music;News, Entertainment;Travel, Culture;Documentary;Travel, Auto;Series, Kids;Religious, Documentary;Series, Kids;Public, Business;Series, News;Outdoor;Weather, Animation;Comedy, Movies;News, Culture;Travel, Education;News, Animation;Family;Kids, Entertainment;Sports, Relax;Travel, Education;Entertainment, Culture;Public, Public;Sports, Entertainment;Family, Public, Culture;Kids, Entertainment;News;Shop, Animation;Movies, Lifestyle;Shop, General;Music;Public, Auto;Travel, Animation;Culture;Entertainment, General;Travel, Family;Music;Religious, Entertainment;General, Entertainment;General;Series, Lifestyle;Travel, Classic;Comedy, Education;Lifestyle;Music;Relax, Cooking;Shop, Kids;Series, Auto;Outdoor;Sports, Culture;Music;Religious, Culture;Religious, Education;Lifestyle;Science, Documentary;Religious, Entertainment;Movies, Kids;Movies, Legislative;News, Animation;Classic;Entertainment, Music;News;Religious, Culture;Sports, Documentary;Relax, Movies;Shop, Culture;Education;Entertainment, Cooking;Education, Culture;Entertainment;Music, Family;General;Movies, Animation;Kids;Music, Education;News;Science, Outdoor;Sports, Comedy;Kids, Documentary;Lifestyle, Outdoor;Travel, Movies;Music, Lifestyle;News, Business;Entertainment, Music;News, Culture;General;Music;News, Education;Religious, Classic;Culture, Classic;Kids, Music;Relax, Entertainment;Outdoor;Series, Comedy;Movies, Cooking;Documentary, Documentary;Outdoor, Documentary;Science, Auto;Documentary, Entertainment;Outdoor, General;Sports, Entertainment;Movies;Series, Kids;Lifestyle, Animation;Entertainment;General;Series, Entertainment;Series, Entertainment;General;News, Animation;Classic, Auto;Outdoor;Series;Sports, Classic;Comedy;Movies, Family;Kids, Entertainment;Interactive, Culture;Lifestyle, Culture;General;Religious, Culture;Family;General, Interactive;News, General;Series, Culture;Family, Animation;Kids;Public, Culture;Entertainment;News, Family;General, Documentary;Entertainment, Classic;Shop, Animation;Entertainment;Series, Animation;Entertainment;Family;General;Series, Auto;Entertainment, Entertainment;Family;General;News, Culture;Education;Public, Documentary;Education;Science, Culture;Education;News, Education;Entertainment;News, Comedy;Movies;Series, Comedy;Movies;Series;Sports, Family;Movies, Comedy;Family;Series, Family;Series, Culture;Entertainment;Sports;Travel, Culture;Entertainment;Music;News, Documentary;Education;Outdoor;Relax, Culture;Entertainment;Sports, Classic;News
-2026-12-24 10:02:00,426 - INFO - [质量检测] 开始...
-2026-12-24 10:02:00,427 - INFO - 开始质量检测，共 2434 个 URL，并发数 80，HTTP 超时 3.5s，FFprobe 启用，超时 3.5s，深度探测启用，超时 5.0s，最小速度 2500kbps
-2026-12-24 10:20:42,095 - INFO - 质量检测完成: 总计=2399 通过=1278 失败=294 超时=391 错误=436
-2026-12-24 10:20:42,096 - INFO - 过滤后: 保留 828 个有效源，移除 1433 个失效源
-2026-12-24 10:20:42,097 - INFO - [黑名单建议] 以下域名检测频繁失败，可考虑加入 url_blacklist：
-2026-12-24 10:20:42,097 - INFO -   http://kkk.888.3116598.xyz  失败次数=302  (empty=205, timeout=97)
-2026-12-24 10:20:42,097 - INFO -   http://ottrrs.hl.chinamobile.com  失败次数=99  (timeout=99)
-2026-12-24 10:20:42,097 - INFO -   https://stream1.freetv.fun  失败次数=53  (failed=53)
-2026-12-24 10:20:42,097 - INFO -   https://zby.130519.xyz  失败次数=46  (error=46)
-2026-12-24 10:20:42,097 - INFO -   http://t.061899.xyz  失败次数=45  (failed=45)
-2026-12-24 10:20:42,097 - INFO -   http://112.27.235.94:8000  失败次数=38  (failed=38)
-2026-12-24 10:20:42,097 - INFO -   http://[2409:8087:8:21::18]  失败次数=37  (error=37)
-2026-12-24 10:20:42,097 - INFO -   http://iptv.huuc.edu.cn  失败次数=33  (timeout=33)
-2026-12-24 10:20:42,097 - INFO -   http://101.35.240.114:88  失败次数=27  (failed=27)
-2026-12-24 10:20:42,097 - INFO -   http://148.135.93.213  失败次数=25  (timeout=25)
-2026-12-24 10:20:42,097 - INFO -   https://iptv.catvod.com  失败次数=22  (failed=22)
-2026-12-24 10:20:42,097 - INFO -   https://live.264788.xyz  失败次数=19  (error=19)
-2026-12-24 10:20:42,097 - INFO -   http://iptv12k.com:35461  失败次数=18  (failed=18)
-2026-12-24 10:20:42,097 - INFO -   http://175.8.28.207:9999  失败次数=14  (error=14)
-2026-12-24 10:20:42,097 - INFO -   https://hls-gateway.vpstv.net  失败次数=14  (failed=14)
-2026-12-24 10:20:42,097 - INFO -   https://cdn.iptv8k.top  失败次数=13  (failed=13)
-2026-12-24 10:20:42,097 - INFO -   http://175.24.134.198:1234  失败次数=12  (empty=11, failed=1)
-2026-12-24 10:20:42,097 - INFO -   http://31.43.191.125:8080  失败次数=9  (failed=6, timeout=3)
-2026-12-24 10:20:42,097 - INFO -   https://epg.pw  失败次数=8  (timeout=8)
-2026-12-24 10:20:42,097 - INFO -   http://jy.bhzz.today:2026  失败次数=7  (timeout=7)
-2026-12-24 10:20:42,097 - INFO -   http://ktpremium.world:2095  失败次数=7  (failed=7)
-2026-12-24 10:20:42,097 - INFO -   http://173.208.212.130:8181  失败次数=6  (error=6)
-2026-12-24 10:20:42,097 - INFO -   https://smart.pendy.dpdns.org  失败次数=6  (error=6)
-2026-12-24 10:20:42,097 - INFO -   http://hlsztemgsplive.miguvideo.com:8080  失败次数=6  (failed=6)
-2026-12-24 10:20:42,097 - INFO -   http://php.jdshipin.com  失败次数=6  (failed=1, timeout=5)
-2026-12-24 10:20:42,098 - INFO -   http://43.152.224.209  失败次数=6  (timeout=6)
-2026-12-24 10:20:42,098 - INFO -   http://api.kkitv.itv888.vip:8080  失败次数=6  (error=6)
-2026-12-24 10:20:42,098 - INFO -   http://207.56.13.146:81  失败次数=5  (timeout=5)
-2026-12-24 10:20:42,098 - INFO -   https://www.freetv.top  失败次数=5  (failed=5)
-2026-12-24 10:20:42,098 - INFO -   http://[2409:8087:1a01:df::4077]  失败次数=5  (error=5)
-2026-12-24 10:20:42,098 - INFO -   http://58.56.162.102:4466  失败次数=5  (timeout=5)
-2026-12-24 10:20:42,098 - INFO -   http://110.40.170.5:8890  失败次数=5  (error=5)
-2026-12-24 10:20:42,098 - INFO -   http://player.cntv.cn  失败次数=5  (error=5)
-2026-12-24 10:20:42,098 - INFO -   http://114.228.118.207:7788  失败次数=5  (error=5)
-2026-12-24 10:20:42,098 - INFO -   http://221.7.175.154:8445  失败次数=5  (timeout=5)
-2026-12-24 10:20:42,098 - INFO -   http://62.210.89.250:24696  失败次数=5  (error=5)
-2026-12-24 10:20:42,098 - INFO -   http://shangyan-livod-cdn.cmsrict.com  失败次数=4  (timeout=4)
-2026-12-24 10:20:42,098 - INFO -   http://bztv.tvbus.cc:8081  失败次数=4  (error=4)
-2026-12-24 10:20:42,098 - INFO -   http://[2409:8087:1a0a:df::404b]  失败次数=4  (error=4)
-2026-12-24 10:20:42,098 - INFO -   http://p.ytelc.com  失败次数=4  (failed=4)
-2026-12-24 10:20:42,098 - INFO -   http://204.12.221.218:8181  失败次数=4  (error=4)
-2026-12-24 10:20:42,098 - INFO -   http://gslbmgsplive.miguvideo.com  失败次数=4  (failed=4)
-2026-12-24 10:20:42,098 - INFO -   http://39.77.161.200:4002  失败次数=4  (error=4)
-2026-12-24 10:20:42,098 - INFO -   https://liveout.xntv.tv  失败次数=4  (error=4)
-2026-12-24 10:20:42,098 - INFO -   http://43.143.112.172:8168  失败次数=4  (failed=4)
-2026-12-24 10:20:42,098 - INFO -   http://live4play.uk  失败次数=4  (error=4)
-2026-12-24 10:20:42,098 - INFO -   http://zby.lskk.top  失败次数=4  (error=1, timeout=3)
-2026-12-24 10:20:42,098 - INFO -   https://shangyan-livod-cdn.cmsrict.com  失败次数=3  (timeout=3)
-2026-12-24 10:20:42,098 - INFO -   http://104.152.209.49:8181  失败次数=3  (error=3)
-2026-12-24 10:20:42,098 - INFO -   https://my9.ltd  失败次数=3  (timeout=3)
-2026-12-24 10:20:42,098 - INFO -   http://39.77.161.195:4002  失败次数=3  (timeout=3)
-2026-12-24 10:20:42,098 - INFO -   http://119.32.12.17:2901  失败次数=3  (timeout=3)
-2026-12-24 10:20:42,098 - INFO -   http://php.jdshipin.com:8880  失败次数=3  (failed=2, timeout=1)
-2026-12-24 10:20:42,098 - INFO -   http://z.b.bkpcp.top  失败次数=3  (timeout=3)
-2026-12-24 10:20:42,098 - INFO -   https://txmov2.a.kwimgs.com  失败次数=3  (failed=1, timeout=2)
-2026-12-24 10:20:42,098 - INFO -   http://8.138.7.223  失败次数=3  (failed=1, timeout=2)
-2026-12-24 10:20:42,098 - INFO -   http://nn.7x9d.cn  失败次数=3  (failed=2, timeout=1)
-2026-12-24 10:20:42,098 - INFO -   https://litv.tzh911.qzz.io  失败次数=3  (error=3)
-2026-12-24 10:20:42,098 - INFO -   http://45.192.97.170:8880  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,098 - INFO -   http://192.151.150.154  失败次数=2  (error=2)
-2026-12-24 10:20:42,099 - INFO -   http://124.112.188.208:4022  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://123.118.61.80:8686  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://111.196.133.116:20000  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://xch819.cn:7788  失败次数=2  (empty=2)
-2026-12-24 10:20:42,099 - INFO -   http://114.254.95.167:4022  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://114.254.36.150:8888  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://rrs01.hw.gmcc.net:8088  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://ott.mobaibox.com  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://39.77.162.173:4002  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://112.109.206.234:9999  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://38.64.72.148:80  失败次数=2  (failed=2)
-2026-12-24 10:20:42,099 - INFO -   http://bp-resource-dfl.bestv.cn  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://119.39.9.8:9901  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://e2.woc.iiiya.cn:28888  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://63.141.230.178:82  失败次数=2  (error=2)
-2026-12-24 10:20:42,099 - INFO -   http://221.7.175.154:85  失败次数=2  (error=2)
-2026-12-24 10:20:42,099 - INFO -   https://cdn6.163189.xyz  失败次数=2  (error=2)
-2026-12-24 10:20:42,099 - INFO -   http://zhibo.hkstv.tv  失败次数=2  (error=2)
-2026-12-24 10:20:42,099 - INFO -   http://180.154.73.187:58888  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://111.22.153.159:35455  失败次数=2  (error=2)
-2026-12-24 10:20:42,099 - INFO -   http://58.19.38.162:9901  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   http://122.228.73.138:2380  失败次数=2  (timeout=2)
-2026-12-24 10:20:42,099 - INFO -   https://cdn12.178.indevs.in  失败次数=2  (failed=2)
-2026-12-24 10:20:42,099 - INFO -   http://112.30.73.119:229  失败次数=1  (error=1)
-2026-12-24 10:20:42,099 - INFO -   http://112.30.73.119:9901  失败次数=1  (error=1)
-2026-12-24 10:20:42,099 - INFO -   https://migu.188766.xyz  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,099 - INFO -   https://myip.pdtvhd.com  失败次数=1  (failed=1)
-2026-12-24 10:20:42,099 - INFO -   http://116.237.170.51:7788  失败次数=1  (error=1)
-2026-12-24 10:20:42,099 - INFO -   http://69.30.245.50  失败次数=1  (error=1)
-2026-12-24 10:20:42,099 - INFO -   http://[2409:8087:1a01:df::4033]  失败次数=1  (error=1)
-2026-12-24 10:20:42,099 - INFO -   http://74.48.192.96:82  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,099 - INFO -   http://59.174.161.9:4022  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,099 - INFO -   http://113.58.6.149:8188  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,099 - INFO -   http://[2409:8087:1:20:20::2c]  失败次数=1  (error=1)
-2026-12-24 10:20:42,099 - INFO -   http://[2409:8087:1a0b:df::4013]  失败次数=1  (error=1)
-2026-12-24 10:20:42,099 - INFO -   http://106.59.3.189:55555  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,099 - INFO -   http://42.237.223.183:8899  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,099 - INFO -   http://123.118.52.88:8686  失败次数=1  (failed=1)
-2026-12-24 10:20:42,099 - INFO -   http://111.122.65.130:4000  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,099 - INFO -   http://27.223.9.202:4001  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,099 - INFO -   http://gxyd.484947.xyz  失败次数=1  (failed=1)
-2026-12-24 10:20:42,099 - INFO -   http://167.88.62.43:64013  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://ali.hlspull.yximgs.com  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://167.88.62.43:64011  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://tencentplay.gztv.com  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   https://tv.cry33.com  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://120.87.19.109:80  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://nas.jk960.cn:8686  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   https://play-qukan.cztv.com  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://zwebl02.cztv.com  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://124.90.45.52:9901  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://218.13.170.98:9901  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://tv.pull.hebtv.com  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://111.59.139.82:11888  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://1.94.31.214  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://198.204.228.26  失败次数=1  (error=1)
-2026-12-24 10:20:42,100 - INFO -   https://idclive.hljtv.com:4430  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   https://hls-qhmh.lanzhousobey.cn  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://[2409:8087:1a01:df::4030]  失败次数=1  (error=1)
-2026-12-24 10:20:42,100 - INFO -   http://goo.bkpcp.top  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://[2409:8087:2001:20:2800:0:df6e:eb0b]  失败次数=1  (error=1)
-2026-12-24 10:20:42,100 - INFO -   http://liveout.btzx.com.cn  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://2d026c.tv.netsite.cc  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://gmxw.7766.org:808  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   https://7612-5516-affc-d88b.kylintv.tv  失败次数=1  (error=1)
-2026-12-24 10:20:42,100 - INFO -   http://bobohome.ignorelist.com:20247  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://cctvtxyh5c.liveplay.myqcloud.com  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://webcast.hkstv.tv  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://litv.zapi.us.kg  失败次数=1  (error=1)
-2026-12-24 10:20:42,100 - INFO -   http://smt.1678520.xyz  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://cdn9.163189.xyz  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://128.14.206.166  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   https://tv.iill.top  失败次数=1  (error=1)
-2026-12-24 10:20:42,100 - INFO -   https://live.catvod.com  失败次数=1  (failed=1)
-2026-12-24 10:20:42,100 - INFO -   http://mytv.cdn.com.mp  失败次数=1  (error=1)
-2026-12-24 10:20:42,100 - INFO -   https://my5353.com  失败次数=1  (error=1)
-2026-12-24 10:20:42,100 - INFO -   http://39.77.159.206:4002  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://60.2.190.206:4000  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://1.192.242.60:8188  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://39.77.160.41:4002  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://117.9.45.217:4022  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://171.8.138.140:8800  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://111.167.224.156:4022  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,100 - INFO -   http://36.129.204.117:9003  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,101 - INFO -   http://180.165.58.191:4022  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,101 - INFO -   http://180.165.51.187:4022  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,101 - INFO -   http://125.43.244.220:9901  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,101 - INFO -   http://125.43.244.141:9901  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,101 - INFO -   http://59.39.89.130:60901  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,101 - INFO -   http://222.89.19.39:808  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,101 - INFO -   http://itv.iptv1688.top:2016  失败次数=1  (error=1)
-2026-12-24 10:20:42,101 - INFO -   http://tvbox6.icu  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,101 - INFO -   http://[2409:8087:5e00:24::2d]  失败次数=1  (error=1)
-2026-12-24 10:20:42,101 - INFO -   http://[2409:8087:1a0b:df::4002]  失败次数=1  (error=1)
-2026-12-24 10:20:42,101 - INFO -   http://[2409:8087:2001:20:2800:0:df6e:eb18]  失败次数=1  (error=1)
-2026-12-24 10:20:42,101 - INFO -   http://39.134.182.166  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,101 - INFO -   https://hrtv.118138.xyz  失败次数=1  (timeout=1)
-2026-12-24 10:20:42,101 - INFO - [质量检测] 完成
-2026-12-24 10:20:42,102 - INFO - [频道] CCTV1 线路从 10 截断至 8
-2026-12-24 10:20:42,102 - INFO - [频道] CCTV2 线路从 11 截断至 8
-2026-12-24 10:20:42,102 - INFO - [频道] CCTV3 线路从 14 截断至 8
-2026-12-24 10:20:42,102 - INFO - [频道] CCTV4 线路从 11 截断至 8
-2026-12-24 10:20:42,103 - INFO - [频道] CCTV6 线路从 19 截断至 8
-2026-12-24 10:20:42,103 - INFO - [频道] CCTV7 线路从 14 截断至 8
-2026-12-24 10:20:42,104 - INFO - [频道] CCTV8 线路从 14 截断至 8
-2026-12-24 10:20:42,104 - INFO - [频道] CCTV10 线路从 13 截断至 8
-2026-12-24 10:20:42,104 - INFO - [频道] CCTV11 线路从 9 截断至 8
-2026-12-24 10:20:42,104 - INFO - [频道] CCTV12 线路从 10 截断至 8
-2026-12-24 10:20:42,105 - INFO - [频道] CCTV13 线路从 9 截断至 8
-2026-12-24 10:20:42,105 - INFO - [频道] CCTV14 线路从 11 截断至 8
-2026-12-24 10:20:42,105 - INFO - [频道] CCTV15 线路从 17 截断至 8
-2026-12-24 10:20:42,106 - INFO - [频道] CCTV16 线路从 15 截断至 8
-2026-12-24 10:20:42,106 - INFO - [频道] CCTV17 线路从 15 截断至 8
-2026-12-24 10:20:42,106 - INFO - [频道] 广东珠江 线路从 10 截断至 8
-2026-12-24 10:20:42,107 - INFO - [频道] 广东民生 线路从 13 截断至 8
-2026-12-24 10:20:42,107 - INFO - [频道] 广州综合 线路从 17 截断至 8
-2026-12-24 10:20:42,107 - INFO - [频道] 深圳卫视 线路从 17 截断至 8
-2026-12-24 10:20:42,108 - INFO - [频道] 湖南卫视 线路从 26 截断至 8
-2026-12-24 10:20:42,108 - INFO - [频道] 浙江卫视 线路从 20 截断至 8
-2026-12-24 10:20:42,108 - INFO - [频道] 东方卫视 线路从 14 截断至 8
-2026-12-24 10:20:42,108 - INFO - [频道] 北京卫视 线路从 15 截断至 8
-2026-12-24 10:20:42,109 - INFO - [频道] 江苏卫视 线路从 14 截断至 8
-2026-12-24 10:20:42,109 - INFO - [频道] 安徽卫视 线路从 13 截断至 8
-2026-12-24 10:20:42,109 - INFO - [频道] 重庆卫视 线路从 10 截断至 8
-2026-12-24 10:20:42,109 - INFO - [频道] 四川卫视 线路从 13 截断至 8
-2026-12-24 10:20:42,110 - INFO - [频道] 东南卫视 线路从 15 截断至 8
-2026-12-24 10:20:42,110 - INFO - [频道] 广东卫视 线路从 16 截断至 8
-2026-12-24 10:20:42,110 - INFO - [频道] 广西卫视 线路从 11 截断至 8
-2026-12-24 10:20:42,111 - INFO - [频道] 甘肃卫视 线路从 12 截断至 8
-2026-12-24 10:20:42,111 - INFO - [频道] 贵州卫视 线路从 9 截断至 8
-2026-12-24 10:20:42,111 - INFO - [频道] 河南卫视 线路从 9 截断至 8
-2026-12-24 10:20:42,112 - INFO - [频道] 湖北卫视 线路从 12 截断至 8
-2026-12-24 10:20:42,112 - INFO - [频道] 江西卫视 线路从 12 截断至 8
-2026-12-24 10:20:42,112 - INFO - [频道] 吉林卫视 线路从 9 截断至 8
-2026-12-24 10:20:42,112 - INFO - [频道] 内蒙古卫视 线路从 13 截断至 8
-2026-12-24 10:20:42,113 - INFO - [频道] 辽宁卫视 线路从 9 截断至 8
-2026-12-24 10:20:42,113 - INFO - [频道] 宁夏卫视 线路从 12 截断至 8
-2026-12-24 10:20:42,113 - INFO - [频道] 青海卫视 线路从 10 截断至 8
-2026-12-24 10:20:42,113 - INFO - [频道] 山东卫视 线路从 15 截断至 8
-2026-12-24 10:20:42,114 - INFO - [频道] 天津卫视 线路从 14 截断至 8
-2026-12-24 10:20:42,114 - INFO - [频道] 云南卫视 线路从 12 截断至 8
-2026-12-24 10:20:42,115 - INFO - [频道] 西藏卫视 线路从 11 截断至 8
-2026-12-24 10:20:42,115 - INFO - [频道] 农林卫视 线路从 11 截断至 8
-2026-12-24 10:20:42,116 - INFO - [频道] TVBS亚洲 线路从 9 截断至 8
-2026-12-24 10:20:42,116 - INFO - [频道] 卡酷少儿 线路从 11 截断至 8
-2026-12-24 10:20:42,117 - INFO - [频道] CHC动作电影 线路从 9 截断至 8
-2026-12-24 10:20:42,118 - INFO - [频道] CHC家庭影院 线路从 9 截断至 8
+2026-12-25 09:58:15,459 - WARNING - [EPG映射] 所有 EPG 源均加载失败，将使用默认数字 ID
+2026-12-25 09:58:15,892 - INFO - url: https://raw.githubusercontent.com/zknjjjx/iptv/main/iptv.m3u 获取成功，判断为m3u格式
+2026-12-25 09:58:15,902 - INFO - url: https://raw.githubusercontent.com/zknjjjx/iptv/main/iptv.m3u 抓取成功，包含频道分类: 更新时间, 央视频道, 💰央视付费频道, 🎵音乐频道, 🏀体育频道, 卫视频道, ☘️广东频道, 广东频道, 体育频道, 港澳代理, ☘️浙江频道, 浙江频道, 🪁动画频道, 儿童频道, 地方频道, ☘️北京频道, 北京频道, ☘️上海频道, 数字频道, 上海频道, 咪咕央视, 动画频道, 移动IPTV, ☘️重庆频道, 重庆频道, ☘️江苏频道, 江苏频道, ☘️辽宁频道, 辽宁频道, ☘️湖南频道, 湖南频道, ☘️湖北频道, 湖北频道, ☘️广西频道, 广西频道, ☘️天津频道, ☘️四川频道, 四川频道, ☘️陕西频道, 陕西频道, ☘️福建频道, 福建频道, ☘️海南频道, 海南频道, ☘️河南频道, 戏曲频道, 河南频道, ☘️河北频道, 河北频道, ☘️贵州频道, 贵州频道, ☘️甘肃频道, 甘肃频道, ☘️新疆频道, ☘️山东频道, 山东频道, ☘️山西频道, 山西频道, ☘️安徽频道, 安徽频道, ☘️宁夏频道, ☘️吉林频道, 吉林频道, ☘️内蒙古频道, 内蒙频道, ☘️云南频道, 云南频道, ☘️青海频道, ☘️黑龙江频道, 黑龙江频道, 🌊港·澳·台, 港澳台频道, 港澳台, 其他频道, 🎬电影频道, APTV专享, 电影, NewTV, 卡通频道, 🎮游戏频道, 游戏频道, 🏛经典剧场, 电视剧, 埋堆堆频道, 电视剧频道, 其他, 4K频道, 备用频道, 纪录片, IHOT频道, NewTV频道, 咪咕赛事, 虎牙影视, 斗鱼影视, 点播电影, 江西频道, 春晚频道, 国际频道, 国际台, 电影频道, 新疆频道, 纪录频道, 天津频道, 音乐频道, 综艺频道, 咪咕直播, 解说频道, 宁夏频道, 春晚, 直播中国, MTV, 收音机频道
+2026-12-25 09:58:16,081 - INFO - url: https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u 获取成功，判断为m3u格式
+2026-12-25 09:58:16,082 - INFO - url: https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u 抓取成功，包含频道分类: 央视频道, 卫视频道, 上海频道, 云南频道, 北京频道, 吉林频道, 四川频道, 天津频道, 宁夏频道, 安徽频道, 山西频道, 广东频道, 广西频道, 新疆频道, 江苏频道, 江西频道, 河北频道, 河南频道, 浙江频道, 湖北频道, 湖南频道, 甘肃频道, 福建频道, 辽宁频道, 重庆频道, 黑龙江频道, 港澳台频道, 文旅频道, 新闻频道, 体育频道, 影视频道, 少儿动漫, 纪录人文, 音乐频道, 戏曲综艺, 其他频道
+2026-12-25 09:58:16,347 - INFO - url: https://iptv-org.github.io/iptv/index.m3u 获取成功，判断为m3u格式
+2026-12-25 09:58:16,364 - INFO - url: https://iptv-org.github.io/iptv/index.m3u 抓取成功，包含频道分类: Movies, General, Music, Entertainment;Family;General, News, Entertainment, Religious, Animation;Kids;Religious, Music;Religious, Public;Weather, News;Public, Classic;Comedy;Public;Series, Undefined, Kids, Series, Business, Sports, Family, Entertainment;Kids, Lifestyle, Lifestyle;Relax, Culture, Comedy, Outdoor, Entertainment;News, Documentary;News, Shop, Auto, Movies;Series, Business;News, Documentary, Entertainment;General;Movies;Music, Science, Education, General;Public, Education;Kids, Movies;Religious, Legislative, Weather, General;Music, Animation, Relax, News;Sports, Education;Outdoor, Culture;News, Comedy;Family;Movies, Culture;Documentary;Entertainment;General;Movies;Music, Lifestyle;Travel, Cooking, Culture;Music, Comedy;Series, Culture;Entertainment;Movies;Music, Classic, Business;Culture;Lifestyle, General;Religious, General;News, Classic;Movies, Travel, Documentary;Education, General;Legislative, Culture;General, Animation;Kids;Series, Classic;Series, Kids;Music, Culture;Documentary, Entertainment;Music, Culture;Education, News;Science, Kids;Science, Business;Documentary, Cooking;Lifestyle, Animation;Kids, Animation;Entertainment, Entertainment;Lifestyle, Classic;Music, Family;Religious, Education;Science, Education;General, Education;Lifestyle, Culture;Entertainment, General;Lifestyle;Music;News, Entertainment;Travel, Culture;Documentary;Travel, Auto;Series, Kids;Religious, Documentary;Series, Kids;Public, Business;Series, News;Outdoor;Weather, Animation;Comedy, Movies;News, Culture;Travel, Education;News, Animation;Family;Kids, Entertainment;Sports, Relax;Travel, Education;Entertainment, Culture;Public, Public;Sports, Entertainment;Family, Public, Culture;Kids, Entertainment;News;Shop, Animation;Movies, Lifestyle;Shop, General;Music;Public, Auto;Travel, Animation;Culture;Entertainment, General;Travel, Family;Music;Religious, Entertainment;General, Entertainment;General;Series, Classic;Comedy, Education;Lifestyle;Music;Relax, Cooking;Shop, Kids;Series, Auto;Outdoor;Sports, Culture;Music;Religious, Culture;Religious, Education;Lifestyle;Science, Documentary;Religious, Entertainment;Movies, Kids;Movies, Legislative;News, Animation;Classic;Entertainment, Music;News;Religious, Culture;Sports, Documentary;Relax, Movies;Shop, Culture;Education;Entertainment, Cooking;Education, Culture;Entertainment;Music, Family;General;Movies, Animation;Kids;Music, Education;News;Science, Outdoor;Sports, Comedy;Kids, Documentary;Lifestyle, Outdoor;Travel, Movies;Music, Lifestyle;News, Business;Entertainment, Music;News, Culture;General;Music;News, Education;Religious, Classic;Culture, Classic;Kids, Entertainment;Outdoor;Series, Comedy;Movies, Cooking;Documentary, Documentary;Outdoor, Documentary;Science, Auto;Documentary, Entertainment;Outdoor, General;Sports, Entertainment;Movies;Series, Kids;Lifestyle, Animation;Entertainment;General;Series, Entertainment;Series, Entertainment;General;News, Animation;Classic, Auto;Outdoor;Series;Sports, Classic;Comedy;Movies, Family;Kids, Entertainment;Interactive, Culture;Lifestyle, Culture;General;Religious, Culture;Family;General, Interactive;News, General;Series, Culture;Family, Animation;Kids;Public, Culture;Entertainment;News, Family;General, Animation;Music, Documentary;Entertainment, Classic;Shop, Animation;Entertainment;Series, Animation;Entertainment;Family;General;Series, Auto;Entertainment, Culture;Education;Public, Documentary;Education;Science, Culture;Education;News, Education;Entertainment;News, Comedy;Movies;Series, Comedy;Movies;Series;Sports, Family;Movies, Comedy;Family;Series, Family;Series, Culture;Entertainment;Sports;Travel, Culture;Entertainment;Music;News, Documentary;Education;Outdoor;Relax, Culture;Entertainment;Sports, Classic;News
+2026-12-25 09:58:20,571 - INFO - [质量检测] 开始...
+2026-12-25 09:58:20,572 - INFO - 开始质量检测，共 2435 个 URL，并发数 80，HTTP 超时 3.5s，FFprobe 启用，超时 3.5s，深度探测启用，超时 5.0s，最小速度 2500kbps
+2026-12-25 10:14:18,738 - INFO - 质量检测完成: 总计=2399 通过=1254 失败=300 超时=496 错误=349
+2026-12-25 10:14:18,740 - INFO - 过滤后: 保留 780 个有效源，移除 1462 个失效源
+2026-12-25 10:14:18,740 - INFO - [黑名单建议] 以下域名检测频繁失败，可考虑加入 url_blacklist：
+2026-12-25 10:14:18,740 - INFO -   http://kkk.888.3116598.xyz  失败次数=302  (empty=119, timeout=183)
+2026-12-25 10:14:18,740 - INFO -   http://ottrrs.hl.chinamobile.com  失败次数=99  (timeout=99)
+2026-12-25 10:14:18,740 - INFO -   https://stream1.freetv.fun  失败次数=53  (failed=53)
+2026-12-25 10:14:18,740 - INFO -   https://zby.130519.xyz  失败次数=46  (error=46)
+2026-12-25 10:14:18,740 - INFO -   http://t.061899.xyz  失败次数=45  (failed=45)
+2026-12-25 10:14:18,740 - INFO -   http://112.27.235.94:8000  失败次数=38  (failed=38)
+2026-12-25 10:14:18,740 - INFO -   http://[2409:8087:8:21::18]  失败次数=37  (error=37)
+2026-12-25 10:14:18,740 - INFO -   http://iptv.huuc.edu.cn  失败次数=33  (timeout=33)
+2026-12-25 10:14:18,740 - INFO -   http://101.35.240.114:88  失败次数=27  (failed=27)
+2026-12-25 10:14:18,740 - INFO -   http://148.135.93.213  失败次数=25  (timeout=25)
+2026-12-25 10:14:18,740 - INFO -   https://iptv.catvod.com  失败次数=22  (failed=22)
+2026-12-25 10:14:18,740 - INFO -   http://iptv12k.com:35461  失败次数=18  (failed=18)
+2026-12-25 10:14:18,740 - INFO -   https://live.264788.xyz  失败次数=17  (error=17)
+2026-12-25 10:14:18,740 - INFO -   http://175.8.28.207:9999  失败次数=14  (error=14)
+2026-12-25 10:14:18,740 - INFO -   https://hls-gateway.vpstv.net  失败次数=14  (failed=14)
+2026-12-25 10:14:18,740 - INFO -   https://cdn.iptv8k.top  失败次数=13  (failed=13)
+2026-12-25 10:14:18,740 - INFO -   http://175.24.134.198:1234  失败次数=12  (empty=11, failed=1)
+2026-12-25 10:14:18,740 - INFO -   http://112.123.243.37:50085  失败次数=9  (timeout=9)
+2026-12-25 10:14:18,740 - INFO -   http://31.43.191.125:8080  失败次数=9  (failed=6, timeout=3)
+2026-12-25 10:14:18,740 - INFO -   http://jy.bhzz.today:2026  失败次数=9  (timeout=9)
+2026-12-25 10:14:18,740 - INFO -   http://114.241.110.52:85  失败次数=7  (timeout=7)
+2026-12-25 10:14:18,740 - INFO -   http://120.198.86.186:9901  失败次数=7  (failed=7)
+2026-12-25 10:14:18,740 - INFO -   http://206.187.210.30  失败次数=7  (error=7)
+2026-12-25 10:14:18,740 - INFO -   https://smart.pendy.dpdns.org  失败次数=6  (error=6)
+2026-12-25 10:14:18,740 - INFO -   http://php.jdshipin.com  失败次数=6  (failed=1, timeout=5)
+2026-12-25 10:14:18,741 - INFO -   http://43.152.224.209  失败次数=6  (timeout=6)
+2026-12-25 10:14:18,741 - INFO -   http://api.kkitv.itv888.vip:8080  失败次数=6  (error=6)
+2026-12-25 10:14:18,741 - INFO -   http://207.56.13.146:81  失败次数=5  (timeout=5)
+2026-12-25 10:14:18,741 - INFO -   https://www.freetv.top  失败次数=5  (failed=5)
+2026-12-25 10:14:18,741 - INFO -   http://[2409:8087:1a01:df::4077]  失败次数=5  (error=5)
+2026-12-25 10:14:18,741 - INFO -   http://119.39.9.8:9901  失败次数=5  (timeout=5)
+2026-12-25 10:14:18,741 - INFO -   http://58.56.162.102:4466  失败次数=5  (timeout=5)
+2026-12-25 10:14:18,741 - INFO -   http://110.40.170.5:8890  失败次数=5  (error=5)
+2026-12-25 10:14:18,741 - INFO -   http://player.cntv.cn  失败次数=5  (error=5)
+2026-12-25 10:14:18,741 - INFO -   http://8.138.7.223  失败次数=5  (failed=2, timeout=3)
+2026-12-25 10:14:18,741 - INFO -   http://114.228.118.207:7788  失败次数=5  (error=5)
+2026-12-25 10:14:18,741 - INFO -   http://221.7.175.154:8445  失败次数=5  (timeout=5)
+2026-12-25 10:14:18,741 - INFO -   http://62.210.89.250:24696  失败次数=5  (error=5)
+2026-12-25 10:14:18,741 - INFO -   http://bztv.tvbus.cc:8081  失败次数=4  (error=4)
+2026-12-25 10:14:18,741 - INFO -   http://[2409:8087:1a0a:df::404b]  失败次数=4  (error=4)
+2026-12-25 10:14:18,741 - INFO -   http://p.ytelc.com  失败次数=4  (failed=4)
+2026-12-25 10:14:18,741 - INFO -   http://gslbmgsplive.miguvideo.com  失败次数=4  (failed=4)
+2026-12-25 10:14:18,741 - INFO -   http://hlsztemgsplive.miguvideo.com:8080  失败次数=4  (failed=4)
+2026-12-25 10:14:18,741 - INFO -   http://39.77.161.200:4002  失败次数=4  (error=4)
+2026-12-25 10:14:18,741 - INFO -   https://liveout.xntv.tv  失败次数=4  (error=4)
+2026-12-25 10:14:18,741 - INFO -   http://43.143.112.172:8168  失败次数=4  (failed=4)
+2026-12-25 10:14:18,741 - INFO -   http://live4play.uk  失败次数=4  (error=4)
+2026-12-25 10:14:18,741 - INFO -   http://zby.lskk.top  失败次数=4  (error=2, timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://45.192.97.170:8880  失败次数=3  (timeout=3)
+2026-12-25 10:14:18,741 - INFO -   https://my9.ltd  失败次数=3  (timeout=3)
+2026-12-25 10:14:18,741 - INFO -   http://180.154.73.87:58888  失败次数=3  (error=2, timeout=1)
+2026-12-25 10:14:18,741 - INFO -   http://39.77.161.195:4002  失败次数=3  (timeout=3)
+2026-12-25 10:14:18,741 - INFO -   http://119.32.12.17:2901  失败次数=3  (timeout=3)
+2026-12-25 10:14:18,741 - INFO -   http://php.jdshipin.com:8880  失败次数=3  (failed=2, timeout=1)
+2026-12-25 10:14:18,741 - INFO -   http://z.b.bkpcp.top  失败次数=3  (timeout=3)
+2026-12-25 10:14:18,741 - INFO -   https://txmov2.a.kwimgs.com  失败次数=3  (failed=1, timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://nn.7x9d.cn  失败次数=3  (failed=3)
+2026-12-25 10:14:18,741 - INFO -   http://ktpremium.world:2095  失败次数=3  (failed=3)
+2026-12-25 10:14:18,741 - INFO -   https://epg.pw  失败次数=3  (timeout=3)
+2026-12-25 10:14:18,741 - INFO -   https://litv.tzh911.qzz.io  失败次数=3  (failed=3)
+2026-12-25 10:14:18,741 - INFO -   http://shangyan-livod-cdn.cmsrict.com  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   https://shangyan-livod-cdn.cmsrict.com  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://173.208.212.130:8181  失败次数=2  (error=2)
+2026-12-25 10:14:18,741 - INFO -   http://104.152.209.49:8181  失败次数=2  (error=2)
+2026-12-25 10:14:18,741 - INFO -   http://198.204.228.26  失败次数=2  (error=2)
+2026-12-25 10:14:18,741 - INFO -   http://204.12.221.218:8181  失败次数=2  (error=2)
+2026-12-25 10:14:18,741 - INFO -   http://124.112.188.208:4022  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://123.118.61.80:8686  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://111.196.133.116:20000  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://xch819.cn:7788  失败次数=2  (empty=2)
+2026-12-25 10:14:18,741 - INFO -   http://123.112.210.241:4022  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://124.64.217.222:8686  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://114.254.36.150:8888  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://rrs01.hw.gmcc.net:8088  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://ott.mobaibox.com  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://39.77.162.173:4002  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://112.109.206.234:9999  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://27.223.9.202:4001  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://38.64.72.148:80  失败次数=2  (failed=2)
+2026-12-25 10:14:18,741 - INFO -   http://e2.woc.iiiya.cn:28888  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://222.169.85.8:9901  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://221.7.175.154:85  失败次数=2  (error=2)
+2026-12-25 10:14:18,741 - INFO -   https://cdn6.163189.xyz  失败次数=2  (error=2)
+2026-12-25 10:14:18,741 - INFO -   http://zhibo.hkstv.tv  失败次数=2  (error=2)
+2026-12-25 10:14:18,741 - INFO -   https://hrtv.118138.xyz  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,741 - INFO -   http://111.22.153.159:35455  失败次数=2  (error=2)
+2026-12-25 10:14:18,742 - INFO -   http://58.19.38.162:9901  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,742 - INFO -   http://122.228.73.138:2380  失败次数=2  (timeout=2)
+2026-12-25 10:14:18,742 - INFO -   https://cdn12.178.indevs.in  失败次数=2  (failed=2)
+2026-12-25 10:14:18,742 - INFO -   http://112.30.73.119:229  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://112.30.73.119:9901  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   https://migu.188766.xyz  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://223.78.65.165:9901  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   https://myip.pdtvhd.com  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://116.237.170.51:7788  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://gmxw.7766.org:808  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://[2409:8087:1a01:df::4033]  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://183.129.255.66:8480  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://74.48.192.96:82  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://59.174.161.9:4022  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://113.58.6.149:8188  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://[2409:8087:1:20:20::2c]  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://[2409:8087:1a0b:df::4013]  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://106.59.3.189:55555  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://42.237.223.183:8899  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://14.145.187.183:4022  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://gxyd.484947.xyz  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://167.88.62.43:64013  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://ali.hlspull.yximgs.com  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://167.88.62.43:64011  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://tencentplay.gztv.com  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   https://tv.cry33.com  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://120.87.19.109:80  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://nas.jk960.cn:8686  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   https://play-qukan.cztv.com  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://zwebl02.cztv.com  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://p2.ioioz.com  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://218.13.170.98:9901  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://tv.pull.hebtv.com  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://107.150.60.122  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://63.141.230.178:82  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://111.59.139.82:11888  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://1.94.31.214  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://113.96.132.22  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   https://idclive.hljtv.com:4430  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   https://hls-qhmh.lanzhousobey.cn  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://[2409:8087:1a01:df::4030]  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://goo.bkpcp.top  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://[2409:8087:2001:20:2800:0:df6e:eb0b]  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://liveout.btzx.com.cn  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://2d026c.tv.netsite.cc  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://go.kdsvip.top  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   https://7612-5516-affc-d88b.kylintv.tv  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://bobohome.ignorelist.com:20247  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://cctvtxyh5c.liveplay.myqcloud.com  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://webcast.hkstv.tv  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   https://piccpndks.v.kcdnvip.com  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://litv.zapi.us.kg  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://smt.1678520.xyz  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://cdn9.163189.xyz  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://128.14.206.166  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   https://tv.iill.top  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   https://live.catvod.com  失败次数=1  (failed=1)
+2026-12-25 10:14:18,742 - INFO -   http://mytv.cdn.com.mp  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   https://my5353.com  失败次数=1  (error=1)
+2026-12-25 10:14:18,742 - INFO -   http://39.77.159.206:4002  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,742 - INFO -   http://60.2.190.206:4000  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://1.192.242.60:8188  失败次数=1  (error=1)
+2026-12-25 10:14:18,743 - INFO -   http://183.184.46.165:8001  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://111.227.202.189:4022  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://39.77.160.41:4002  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://117.9.45.217:4022  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://36.129.204.117:9003  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://111.122.65.130:4000  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://125.43.244.220:9901  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://125.43.244.141:9901  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://59.39.89.130:60901  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://222.89.19.39:808  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://itv.iptv1688.top:2016  失败次数=1  (error=1)
+2026-12-25 10:14:18,743 - INFO -   http://tvbox6.icu  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://120.238.84.45:9901  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO -   http://[2409:8087:5e00:24::2d]  失败次数=1  (error=1)
+2026-12-25 10:14:18,743 - INFO -   http://[2409:8087:1a0b:df::4002]  失败次数=1  (error=1)
+2026-12-25 10:14:18,743 - INFO -   http://[2409:8087:2001:20:2800:0:df6e:eb18]  失败次数=1  (error=1)
+2026-12-25 10:14:18,743 - INFO -   http://39.134.182.166  失败次数=1  (timeout=1)
+2026-12-25 10:14:18,743 - INFO - [质量检测] 完成
+2026-12-25 10:14:18,744 - INFO - [频道] CCTV1 线路从 10 截断至 8
+2026-12-25 10:14:18,744 - INFO - [频道] CCTV2 线路从 10 截断至 8
+2026-12-25 10:14:18,744 - INFO - [频道] CCTV3 线路从 13 截断至 8
+2026-12-25 10:14:18,744 - INFO - [频道] CCTV4 线路从 10 截断至 8
+2026-12-25 10:14:18,745 - INFO - [频道] CCTV6 线路从 17 截断至 8
+2026-12-25 10:14:18,745 - INFO - [频道] CCTV7 线路从 16 截断至 8
+2026-12-25 10:14:18,745 - INFO - [频道] CCTV8 线路从 13 截断至 8
+2026-12-25 10:14:18,745 - INFO - [频道] CCTV10 线路从 12 截断至 8
+2026-12-25 10:14:18,746 - INFO - [频道] CCTV11 线路从 10 截断至 8
+2026-12-25 10:14:18,746 - INFO - [频道] CCTV12 线路从 13 截断至 8
+2026-12-25 10:14:18,746 - INFO - [频道] CCTV13 线路从 10 截断至 8
+2026-12-25 10:14:18,746 - INFO - [频道] CCTV14 线路从 13 截断至 8
+2026-12-25 10:14:18,747 - INFO - [频道] CCTV15 线路从 15 截断至 8
+2026-12-25 10:14:18,747 - INFO - [频道] CCTV16 线路从 13 截断至 8
+2026-12-25 10:14:18,747 - INFO - [频道] CCTV17 线路从 15 截断至 8
+2026-12-25 10:14:18,747 - INFO - [频道] CETV1 线路从 9 截断至 8
+2026-12-25 10:14:18,748 - INFO - [频道] 广东珠江 线路从 10 截断至 8
+2026-12-25 10:14:18,748 - INFO - [频道] 广东民生 线路从 12 截断至 8
+2026-12-25 10:14:18,749 - INFO - [频道] 广州综合 线路从 17 截断至 8
+2026-12-25 10:14:18,749 - INFO - [频道] 深圳卫视 线路从 14 截断至 8
+2026-12-25 10:14:18,749 - INFO - [频道] 湖南卫视 线路从 22 截断至 8
+2026-12-25 10:14:18,749 - INFO - [频道] 浙江卫视 线路从 19 截断至 8
+2026-12-25 10:14:18,750 - INFO - [频道] 东方卫视 线路从 15 截断至 8
+2026-12-25 10:14:18,750 - INFO - [频道] 北京卫视 线路从 13 截断至 8
+2026-12-25 10:14:18,750 - INFO - [频道] 江苏卫视 线路从 13 截断至 8
+2026-12-25 10:14:18,751 - INFO - [频道] 安徽卫视 线路从 13 截断至 8
+2026-12-25 10:14:18,751 - INFO - [频道] 重庆卫视 线路从 10 截断至 8
+2026-12-25 10:14:18,751 - INFO - [频道] 四川卫视 线路从 13 截断至 8
+2026-12-25 10:14:18,751 - INFO - [频道] 东南卫视 线路从 12 截断至 8
+2026-12-25 10:14:18,752 - INFO - [频道] 广东卫视 线路从 14 截断至 8
+2026-12-25 10:14:18,752 - INFO - [频道] 广西卫视 线路从 11 截断至 8
+2026-12-25 10:14:18,753 - INFO - [频道] 甘肃卫视 线路从 11 截断至 8
+2026-12-25 10:14:18,753 - INFO - [频道] 贵州卫视 线路从 9 截断至 8
+2026-12-25 10:14:18,754 - INFO - [频道] 湖北卫视 线路从 11 截断至 8
+2026-12-25 10:14:18,754 - INFO - [频道] 江西卫视 线路从 10 截断至 8
+2026-12-25 10:14:18,754 - INFO - [频道] 吉林卫视 线路从 9 截断至 8
+2026-12-25 10:14:18,754 - INFO - [频道] 内蒙古卫视 线路从 11 截断至 8
+2026-12-25 10:14:18,755 - INFO - [频道] 辽宁卫视 线路从 9 截断至 8
+2026-12-25 10:14:18,755 - INFO - [频道] 宁夏卫视 线路从 10 截断至 8
+2026-12-25 10:14:18,755 - INFO - [频道] 青海卫视 线路从 9 截断至 8
+2026-12-25 10:14:18,756 - INFO - [频道] 山东卫视 线路从 13 截断至 8
+2026-12-25 10:14:18,756 - INFO - [频道] 天津卫视 线路从 13 截断至 8
+2026-12-25 10:14:18,757 - INFO - [频道] 云南卫视 线路从 13 截断至 8
+2026-12-25 10:14:18,757 - INFO - [频道] 西藏卫视 线路从 10 截断至 8
+2026-12-25 10:14:18,757 - INFO - [频道] 农林卫视 线路从 9 截断至 8
+2026-12-25 10:14:18,758 - INFO - [频道] TVBS亚洲 线路从 9 截断至 8
+2026-12-25 10:14:18,759 - INFO - [频道] 卡酷少儿 线路从 10 截断至 8
